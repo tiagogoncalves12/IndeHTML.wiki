@@ -1,0 +1,2 @@
+Welcome to the IndeHTML wiki!
+Benefícios ea prática regular da musculação nos traz inúmeros benefícios, dentre eles a grande produção de miocinas que são obtidas através da contração muscular, as miocinas são conhecidas pelos seus efeitos no sistema imunológico agindo em oposição às citocinas pró inflamatórias, gerando com isso efeito anti-inflamatórios, promovendo efeitos benéficos em caso às doenças cardiovasculares, diabetes tipo II, obesidade, hipertensão arterial, e umas doenças.
